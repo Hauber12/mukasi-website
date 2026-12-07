@@ -23,6 +23,9 @@ mukasi/img/                     Bilder, die index.html zur Laufzeit lädt
 
 Neue Bilder einfach in `mukasi/img/` hochladen – sie erscheinen danach in der Bildauswahl im Admin-Tool.
 
+Die drei Fotos in der Instagram-Karte auf der Startseite sind `mukasi/img/insta-vorschau-1.jpg` bis `-3.jpg`
+(quadratisch, ca. 480 × 480 px). Zum Austauschen einfach eine Datei mit gleichem Namen hochladen.
+
 ## Wichtig beim Ändern
 
 - `index.html` ist ein exportiertes Bundle. Inhalte aus `content-global.js` sind darin **eingebettet**:
