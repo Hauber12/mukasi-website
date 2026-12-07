@@ -11,6 +11,7 @@ admint.html                     Admin-Tool zum Bearbeiten der Termine (passwortg
 mukasi/data/termine.js          Termine – wird live von index.html und admint.html geladen
 mukasi/data/content-global.js   Inhalte (Chronik, Vorstand, Ehrenmitglieder, Feste) – Quelldatei
 mukasi/img/                     Bilder, die index.html zur Laufzeit lädt
+mukasi/img/seite/                Fotos/Logo der Seite (aus dem Bundle ausgelagert), Favicon, Link-Vorschaubild
 ```
 
 ## Termine ändern
@@ -31,7 +32,9 @@ Die drei Fotos in der Instagram-Karte auf der Startseite sind `mukasi/img/insta-
 - `index.html` ist ein exportiertes Bundle. Inhalte aus `content-global.js` sind darin **eingebettet**:
   Eine Änderung an `mukasi/data/content-global.js` allein ändert die Live-Seite nicht.
 - Änderungen direkt an `index.html` / `admint.html` (Hover-Fix, Bild pro Termin, Laden von `termine.js`,
-  Hosting-Abschnitt im Datenschutz) müssen auch im Design-Projekt nachgezogen werden,
+  ausgelagerte Fotos, Titel/Vorschau, Datenschutz-Abschnitte Hosting & Kontaktformular) müssen auch im Design-Projekt nachgezogen werden,
   sonst sind sie beim nächsten Export wieder weg.
 - Bilder werden über ihren Dateinamen referenziert – nicht umbenennen.
+- Titel, Beschreibung und Link-Vorschau (WhatsApp, Google) stehen ganz oben in `index.html`.
+  Bei einer eigenen Domain dort `og:url` und `og:image` anpassen.
 - Seiten werden über Anker verlinkt, z. B. `…/#termine`, `…/#jugend`, `…/#kontakt`.
