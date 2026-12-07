@@ -53,6 +53,7 @@ window.MUKASI_TERMINE_LIVE = window.MUKASI_TERMINE = [
   {"title": "Adventssingen Simmerberg", "date": "2026-12-13T19:30", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Spielen unterm Christbaum", "date": "2026-12-24T00:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Silvesterblasen – Tag 1", "date": "2026-12-28T09:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
-  {"title": "Silvesterblasen – Tag 2", "date": "2026-12-29T08:30", "year": "2026", "type": "auftritt", "location": "", "notes": "Simmerberg"}
+  {"title": "Silvesterblasen – Tag 2", "date": "2026-12-29T08:30", "year": "2026", "type": "auftritt", "location": "", "notes": "Simmerberg"},
+  {"title": "Näääxxt Fescht 10.0", "date": "2027-05-05T00:00", "year": "2027", "type": "verein", "location": "Simmerberg", "notes": "5. – 8. Mai 2027", "image": "save-the-date-nf10.webp"}
 ];
 window.dispatchEvent(new Event('mukasi:termine'));

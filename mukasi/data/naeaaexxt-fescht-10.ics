@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Musikkapelle Simmerberg e.V.//Website//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:naeaaexxt-fescht-10-2027@musikkapelle-simmerberg
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270509
+SUMMARY:Näääxxt Fescht 10.0
+LOCATION:Simmerberg
+DESCRIPTION:Save the Date – Näääxxt Fescht 10.0 der Musikkapelle Simmerberg e.V.
+END:VEVENT
+END:VCALENDAR
