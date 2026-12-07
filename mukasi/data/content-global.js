@@ -52,10 +52,13 @@ const chronik = [
 ].map(([year, text]) => ({ year, text, major: ["1886","1889","1947","1979","1987","2009","2013","2014","2018"].includes(year) }));
 
 const vorstand = [
-  { group: "Musikalische Leitung", people: [["Arthur Wegmann","1. Dirigent"]] },
-  { group: "Vorstandsteam", people: [["Markus Ihler","Vorstand"],["Josef Müller","Vorstand"],["Martin Wucher","Vorstand"]] },
-  { group: "Verwaltung & Organisation", people: [["Katharina Mamerow","Schriftführerin"],["Regina Müller","Kassiererin"],["Steffi Koch","Marketing & Datenschutz"],["Daniela Ihler","Organisation Proberaum"]] },
-  { group: "Ausstattung, Noten & Jugend", people: [["Jakob Hauber","Jugendvertreter"],["Birgit Lommer","Zeugwartin"],["Geli Sprung","Instrumentenwartin"],["Matthias Schadt","Notenwart"],["Christian Hauber","Beisitzer"]] }
+  { group: "Vorstände", people: [["Markus Ihler","Vorstand"],["Martin Wucher","Vorstand"],["Josef Müller","Vorstand"]] },
+  { group: "Musikalische Leitung", people: [["Anton Lehner","1. Dirigent"],["Tobias Boch","2. Dirigent"]] },
+  { group: "Verwaltung & Finanzen", people: [["Katharina Mamerow","Schriftführerin"],["Regina Müller","Kassiererin"]] },
+  { group: "Öffentlichkeitsarbeit", people: [["Steffi Koch","Marketing"]] },
+  { group: "Jugend", people: [["Jakob Hauber","Jugendvertreter"]] },
+  { group: "Ausstattung & Proberaum", people: [["Matthias Schadt","Notenwart"],["Geli Sprung","Instrumentenwartin"],["Birgit Lommer","Trachtenwartin"],["Daniela Ihler","Raumwartin"]] },
+  { group: "Beisitzer", people: [["Christian Hauber","Beisitzer"]] }
 ].map(g => ({ group: g.group, people: g.people.map(([name, role]) => ({ name, role, initials: name.split(" ").map(w => w[0]).join("") })) }));
 
 const ehren = [["Franz Hartmann","Ehrendirigent"],["Erich Paptistella",""],["Richard Wilhelmi",""],["Michaela Deubele",""],["Josef Hartmann",""],["Adolf Hartmann",""],["Adolf Paptistella",""],["Michael Blank",""]].map(([name, role]) => ({ name, role }));
