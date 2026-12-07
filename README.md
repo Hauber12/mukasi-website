@@ -32,7 +32,8 @@ Die drei Fotos in der Instagram-Karte auf der Startseite sind `mukasi/img/insta-
 - `index.html` ist ein exportiertes Bundle. Inhalte aus `content-global.js` sind darin **eingebettet**:
   Eine Änderung an `mukasi/data/content-global.js` allein ändert die Live-Seite nicht.
 - Änderungen direkt an `index.html` / `admint.html` (Hover-Fix, Bild pro Termin, Laden von `termine.js`,
-  ausgelagerte Fotos, Titel/Vorschau, Datenschutz-Abschnitte Hosting & Kontaktformular) müssen auch im Design-Projekt nachgezogen werden,
+  ausgelagerte Fotos, Titel/Vorschau, Datenschutz-Abschnitte Hosting & Kontaktformular,
+  Instagram-Karte, mobile Termin-Ansichten, einklappbare vergangene Termine, Footer mobil) müssen auch im Design-Projekt nachgezogen werden,
   sonst sind sie beim nächsten Export wieder weg.
 - Bilder werden über ihren Dateinamen referenziert – nicht umbenennen.
 - Titel, Beschreibung und Link-Vorschau (WhatsApp, Google) stehen ganz oben in `index.html`.
