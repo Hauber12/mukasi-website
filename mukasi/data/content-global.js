@@ -69,9 +69,9 @@ const feste = [
 ["flyer-nf7.png","2 Tage · Holz-Optik","Näääxxt Fescht 7.0","12. – 13. Mai 2023",["Freitag: Die 4 Lustigen 5 · Fäaschtbänkler · DJ Marco Mzee","Samstag: MV Scheffau · Allgäu Feager · Lorenz Büffel"]],
 ["flyer-nf6.jpg","Comeback nach Corona","Näääxxt Fescht 6.0","26. – 28. Mai 2022 · Festplatz Simmerberg",["Donnerstag: Alpenblech · Die Draufgänger · La Paloma Boys","Freitag: Die 4 Lustigen 5 · Fäaschtbänkler · DJ Marco Mzee","Samstag: Christoph Glassehner · Allgäu Feager · Melissa Naschenweng"]],
 ["flyer-nf5.jpg","Beheiztes Festzelt","Näääxxt Fescht 5.0","10. – 11. Mai 2019",["Freitag: Alpensound · Powerkryner","Samstag: Die 4 Lustigen 5 · Lederrebellen"]],
-["flyer-bezirksmusikfest.jpg","4 Tage · Bezirksmusikfest","56. Bezirksmusikfest in Simmerberg","10. – 13. Mai 2018",["Do: MV Ellhofen · La Paloma Boys · Fäaschtbänkler","Freitag: Bayern · Allgäu Feager","Samstag: MV Scheffau · Powerkryner","Sonntag: OHO · 4 Lustigen 5 · MK Wohmbrechts & Gestratz"]],
+["flyer-bezirksmusikfest.jpg","4 Tage · Bezirksmusikfest","56. Bezirksmusikfest in Simmerberg","10. – 13. Mai 2018",["Do: MV Ellhofen · La Paloma Boys · Fäaschtbänkler","Freitag: Alpensound · Allgäu Feager","Samstag: MV Scheffau · Powerkryner","Sonntag: OHO · 4 Lustigen 5 · MK Wohmbrechts & Gestratz"]],
 ["flyer-nf3.png","Festplatz Simmerberg","Näääxxt Fescht 3.0","05. – 06. Mai 2017",["Freitag: Lederrebellen","Samstag: Allgäu Feager · Powerkryner"]],
-["flyer-nf2.jpg","Eintritt 9 €","Näääxxt Fescht 2.0","06. – 07. Mai 2016",["Freitag: Lederrebellen","Samstag: Quattropoly · Fättes Blech · Die Brasserie DJ Marco Mzee"]],
+["flyer-nf2.jpg","Eintritt 9 €","Näääxxt Fescht 2.0","06. – 07. Mai 2016",["Freitag: Lederrebellen","Samstag: Quattropoly · Fättes Blech · Die Brasserie · DJ Marco Mzee"]],
 ["flyer-nf1.jpg","Wo alles begann","Näääxxt Fescht 1.0","17. – 18. April 2015",["Freitag: Lederrebellen","Samstag: DJ Marco Mzee · Dorfrocker"]]
 ].map(([img, kicker, title, date, lines]) => ({ img: "mukasi/img/" + img, kicker, title, date, year: (date.match(/\d{4}/) || [""])[0], lines: lines.map(t => ({ t })) }));
 
