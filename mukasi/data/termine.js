@@ -23,7 +23,7 @@ window.MUKASI_TERMINE_LIVE = window.MUKASI_TERMINE = [
   {"title": "4. Standkonzert – Frühschoppen", "date": "2026-09-13T10:30", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": "mit Trachtenverein"},
   {"title": "Erntedank Simmerberg", "date": "2026-10-04T10:15", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": "Fahnenabordnung"},
   {"title": "Volkstrauertag", "date": "2026-11-15T10:15", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": "Fahnenabordnung"},
-  {"title": "Jahreskonzert", "date": "2026-11-28T00:00", "year": "2026", "type": "konzert", "location": "Simmerberg", "notes": ""},
+  {"title": "Jahreskonzert", "date": "2026-11-28T20:00", "year": "2026", "type": "konzert", "location": "Turn- & Festhalle Simmerberg", "notes": "", "image": "jahreskonzert-2026.webp", "programm": "programm-jahreskonzert-2026.pdf"},
   {"title": "Weihnachtsmarkt Simmerberg", "date": "2026-11-29T13:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Adventssingen Simmerberg", "date": "2026-12-13T19:30", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Spielen unterm Christbaum", "date": "2026-12-24T00:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
