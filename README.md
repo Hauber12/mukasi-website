@@ -12,6 +12,7 @@ mukasi/data/termine.js          Termine – wird live von index.html und admint.
 mukasi/data/content-global.js   Inhalte (Chronik, Vorstand, Ehrenmitglieder, Feste) – Quelldatei
 mukasi/img/                     Bilder, die index.html zur Laufzeit lädt
 mukasi/img/seite/                Fotos/Logo der Seite (aus dem Bundle ausgelagert), Favicon, Link-Vorschaubild
+mukasi/img/klein/                verkleinerte Register-Fotos für die Leiste „Unsere Register“ auf der Startseite
 mukasi/downloads/                Formulare (Förderantrag, Beitrittserklärung) als PDF + Word – zum Aktualisieren Datei mit gleichem Namen ersetzen
 ```
 
