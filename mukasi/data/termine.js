@@ -28,7 +28,12 @@ window.MUKASI_TERMINE_LIVE = window.MUKASI_TERMINE = [
   {"title": "Adventssingen Simmerberg", "date": "2026-12-13T19:30", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Spielen unterm Christbaum", "date": "2026-12-24T00:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Silvesterblasen – Tag 1", "date": "2026-12-28T09:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
-  {"title": "Silvesterblasen – Tag 2", "date": "2026-12-29T08:30", "year": "2026", "type": "auftritt", "location": "", "notes": "Simmerberg"},
-  {"title": "Näääxxt Fescht 10.0", "date": "2027-05-05T00:00", "year": "2027", "type": "verein", "location": "Simmerberg", "notes": "5. – 8. Mai 2027", "image": "save-the-date-nf10.webp"}
+  {"title": "Silvesterblasen – Tag 2", "date": "2026-12-29T08:30", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
+  {"title": "Narrensprung Simmerberg", "date": "2027-01-15T00:00", "year": "2027", "type": "auftritt", "location": "Simmerberg", "notes": ""},
+  {"title": "Kinderfasching Simmerberg", "date": "2027-01-24T00:00", "year": "2027", "type": "verein", "location": "Simmerberg", "notes": ""},
+  {"title": "Näääxxt Fescht 10.0", "date": "2027-05-05T00:00", "year": "2027", "type": "verein", "location": "Simmerberg", "notes": "5. – 8. Mai 2027", "image": "save-the-date-nf10.webp"},
+  {"title": "Bezirksmusikfest Oberreute (Stimmungsauftritt)", "date": "2027-07-11T00:00", "year": "2027", "type": "auftritt", "location": "Oberreute", "notes": ""},
+  {"title": "Doppelfest Scheffau (Stimmungsabend)", "date": "2027-07-22T00:00", "year": "2027", "type": "auftritt", "location": "Scheffau", "notes": ""},
+  {"title": "Heimatfest Maierhöfen (Stimmungsabend)", "date": "2027-09-09T00:00", "year": "2027", "type": "auftritt", "location": "Maierhöfen", "notes": ""}
 ];
 window.dispatchEvent(new Event('mukasi:termine'));
