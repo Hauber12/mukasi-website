@@ -3,6 +3,7 @@
    Bild pro Termin (optional): "image": "dateiname.jpg" aus mukasi/img/ – ohne Angabe wird automatisch ein passendes Bild gewählt.
 */
 window.MUKASI_TERMINE_LIVE = window.MUKASI_TERMINE = [
+  {"title": "Faschingsumzug Schätzhüterinnen", "date": "2026-01-17T17:01", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
   {"title": "Kinderfasching Simmerberg", "date": "2026-02-01T13:13", "year": "2026", "type": "verein", "location": "Simmerberg", "notes": ""},
   {"title": "Generalversammlung", "date": "2026-03-06T19:30", "year": "2026", "type": "verein", "location": "Krone (Simmerberg)", "notes": ""},
   {"title": "Maibaum aufstellen", "date": "2026-05-01T00:00", "year": "2026", "type": "auftritt", "location": "Simmerberg", "notes": ""},
